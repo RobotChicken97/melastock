@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Node / front-end
+node_modules/
+.pnp*
+
+# Bench / Frappe artifacts
+sites/assets/
+sites/*/public/files/
+sites/*/public/backups/
+sites/*/private/backups/
+sites/*/private/files/
+sites/*/locks/
+sites/*/site_config.json
+sites/common_site_config.json
+sites/currentsite.txt
+sites/*/.test_log
+config/pids/
+config/bench_build.lock
+config/site_config.lock
+config/scheduler_process
+*.log
+
+# Bench apps (manage with bench get-app)
+apps/frappe/
+apps/erpnext/
+apps/hrms/
+
+# OS / tooling
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Build outputs
+*.tar.gz
+*.zip
+
+# Environment and archived data
+env/
+archived/
+logs/
